@@ -1,4 +1,8 @@
 # Clash
+
+[![NuGet Version](https://img.shields.io/nuget/v/Clash)](https://www.nuget.org/packages/Clash)
+[![NuGet Downloads](https://img.shields.io/nuget/dt/Clash)](https://www.nuget.org/packages/Clash)
+
 A simple to use, efficient, and full-featured Command Line Argument Parser library for C# .NET
 
 ### What is Clash?
